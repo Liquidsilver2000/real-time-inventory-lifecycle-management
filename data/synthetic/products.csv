@@ -1,0 +1,91 @@
+product_id,product_name,category,reorder_point,shelf_life_days
+PRD-0001,Synthetic perishable product 001,Bait,60,10
+PRD-0002,Synthetic perishable product 002,Equipment part,86,10
+PRD-0003,Synthetic perishable product 003,Additive,88,10
+PRD-0004,Synthetic perishable product 004,Packaging,57,10
+PRD-0005,Synthetic perishable product 005,Packaging,92,10
+PRD-0006,Synthetic perishable product 006,Equipment part,50,10
+PRD-0007,Synthetic perishable product 007,Bait,46,10
+PRD-0008,Synthetic perishable product 008,Additive,77,10
+PRD-0009,Synthetic perishable product 009,Bait,74,10
+PRD-0010,Synthetic perishable product 010,Bait,39,10
+PRD-0011,Synthetic perishable product 011,Additive,88,10
+PRD-0012,Synthetic perishable product 012,Equipment part,43,10
+PRD-0013,Synthetic perishable product 013,Additive,86,10
+PRD-0014,Synthetic perishable product 014,Equipment part,30,10
+PRD-0015,Synthetic perishable product 015,Additive,85,10
+PRD-0016,Synthetic perishable product 016,Equipment part,85,10
+PRD-0017,Synthetic perishable product 017,Additive,84,10
+PRD-0018,Synthetic perishable product 018,Bait,76,10
+PRD-0019,Synthetic perishable product 019,Equipment part,63,10
+PRD-0020,Synthetic perishable product 020,Packaging,79,10
+PRD-0021,Synthetic perishable product 021,Additive,49,10
+PRD-0022,Synthetic perishable product 022,Packaging,84,10
+PRD-0023,Synthetic perishable product 023,Bait,68,10
+PRD-0024,Synthetic perishable product 024,Equipment part,62,10
+PRD-0025,Synthetic perishable product 025,Equipment part,65,10
+PRD-0026,Synthetic perishable product 026,Additive,69,10
+PRD-0027,Synthetic perishable product 027,Packaging,32,10
+PRD-0028,Synthetic perishable product 028,Equipment part,39,10
+PRD-0029,Synthetic perishable product 029,Additive,47,10
+PRD-0030,Synthetic perishable product 030,Packaging,38,10
+PRD-0031,Synthetic perishable product 031,Packaging,60,10
+PRD-0032,Synthetic perishable product 032,Bait,76,10
+PRD-0033,Synthetic perishable product 033,Bait,75,10
+PRD-0034,Synthetic perishable product 034,Additive,62,10
+PRD-0035,Synthetic perishable product 035,Equipment part,89,10
+PRD-0036,Synthetic perishable product 036,Bait,69,10
+PRD-0037,Synthetic perishable product 037,Equipment part,35,10
+PRD-0038,Synthetic perishable product 038,Equipment part,83,10
+PRD-0039,Synthetic perishable product 039,Packaging,70,10
+PRD-0040,Synthetic perishable product 040,Additive,74,10
+PRD-0041,Synthetic perishable product 041,Bait,69,10
+PRD-0042,Synthetic perishable product 042,Equipment part,68,10
+PRD-0043,Synthetic perishable product 043,Additive,36,10
+PRD-0044,Synthetic perishable product 044,Packaging,69,10
+PRD-0045,Synthetic perishable product 045,Bait,85,10
+PRD-0046,Synthetic perishable product 046,Equipment part,51,10
+PRD-0047,Synthetic perishable product 047,Packaging,72,10
+PRD-0048,Synthetic perishable product 048,Equipment part,32,10
+PRD-0049,Synthetic perishable product 049,Additive,54,10
+PRD-0050,Synthetic perishable product 050,Equipment part,60,10
+PRD-0051,Synthetic perishable product 051,Equipment part,98,10
+PRD-0052,Synthetic perishable product 052,Bait,45,10
+PRD-0053,Synthetic perishable product 053,Packaging,49,10
+PRD-0054,Synthetic perishable product 054,Packaging,58,10
+PRD-0055,Synthetic perishable product 055,Packaging,99,10
+PRD-0056,Synthetic perishable product 056,Bait,89,10
+PRD-0057,Synthetic perishable product 057,Additive,32,10
+PRD-0058,Synthetic perishable product 058,Bait,46,10
+PRD-0059,Synthetic perishable product 059,Additive,87,10
+PRD-0060,Synthetic perishable product 060,Additive,34,10
+PRD-0061,Synthetic perishable product 061,Equipment part,89,10
+PRD-0062,Synthetic perishable product 062,Additive,49,10
+PRD-0063,Synthetic perishable product 063,Packaging,94,10
+PRD-0064,Synthetic perishable product 064,Equipment part,50,10
+PRD-0065,Synthetic perishable product 065,Packaging,60,10
+PRD-0066,Synthetic perishable product 066,Packaging,76,10
+PRD-0067,Synthetic perishable product 067,Equipment part,38,10
+PRD-0068,Synthetic perishable product 068,Packaging,68,10
+PRD-0069,Synthetic perishable product 069,Bait,65,10
+PRD-0070,Synthetic perishable product 070,Packaging,84,10
+PRD-0071,Synthetic perishable product 071,Equipment part,99,10
+PRD-0072,Synthetic perishable product 072,Bait,76,10
+PRD-0073,Synthetic perishable product 073,Packaging,58,10
+PRD-0074,Synthetic perishable product 074,Bait,58,10
+PRD-0075,Synthetic perishable product 075,Additive,59,10
+PRD-0076,Synthetic perishable product 076,Packaging,86,10
+PRD-0077,Synthetic perishable product 077,Packaging,52,10
+PRD-0078,Synthetic perishable product 078,Bait,41,10
+PRD-0079,Synthetic perishable product 079,Additive,53,10
+PRD-0080,Synthetic perishable product 080,Additive,31,10
+PRD-0081,Synthetic perishable product 081,Equipment part,37,10
+PRD-0082,Synthetic perishable product 082,Packaging,36,10
+PRD-0083,Synthetic perishable product 083,Bait,84,10
+PRD-0084,Synthetic perishable product 084,Equipment part,80,10
+PRD-0085,Synthetic perishable product 085,Additive,78,10
+PRD-0086,Synthetic perishable product 086,Additive,62,10
+PRD-0087,Synthetic perishable product 087,Bait,80,10
+PRD-0088,Synthetic perishable product 088,Packaging,41,10
+PRD-0089,Synthetic perishable product 089,Equipment part,93,10
+PRD-0090,Synthetic perishable product 090,Equipment part,65,10

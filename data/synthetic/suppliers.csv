@@ -1,0 +1,9 @@
+supplier_id,supplier_name,lead_time_days,on_time_rate,quality_rate
+SUP-001,Synthetic Lifecycle Supplier 1,13,0.857,0.927
+SUP-002,Synthetic Lifecycle Supplier 2,2,0.92,0.997
+SUP-003,Synthetic Lifecycle Supplier 3,7,0.869,0.978
+SUP-004,Synthetic Lifecycle Supplier 4,10,0.817,0.972
+SUP-005,Synthetic Lifecycle Supplier 5,7,0.822,0.945
+SUP-006,Synthetic Lifecycle Supplier 6,6,0.983,0.927
+SUP-007,Synthetic Lifecycle Supplier 7,3,0.973,0.91
+SUP-008,Synthetic Lifecycle Supplier 8,5,0.933,0.99

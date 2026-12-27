@@ -30,7 +30,7 @@ Python 3.11+, Streamlit, Pandas, NumPy, Plotly, SQLite, OpenPyXL and Pytest.
 
 ## Application screenshots
 
-![Application overview](assets/screenshots/application.png)
+![Application overview](assets/screenshots/application-overview.png)
 
 
 ![Analytical workflow](assets/screenshots/02_analytical_workflow.png)

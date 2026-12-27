@@ -30,8 +30,12 @@ Python 3.11+, Streamlit, Pandas, NumPy, Plotly, SQLite, OpenPyXL and Pytest.
 
 ## Application screenshots
 
-![Application overview](assets/screenshots/application-overview.png)
+![Application overview](assets/screenshots/application.png)
 
+
+![Analytical workflow](assets/screenshots/02_analytical_workflow.png)
+
+*Analytical workflow: representative analytical results from the application.*
 The screenshot is captured from the local synthetic demonstration. Architecture illustrations are in `assets/diagrams/`.
 
 ## Repository structure
